@@ -17,8 +17,8 @@ const int ENB = 33; // Velocidad Motor B (PWM)
 
 
 // ---------- WiFi ----------
-const char* WIFI_SSID = "RedmiNote10S";
-const char* WIFI_PASS = "EldjaerRobinson";
+const char* WIFI_SSID = "TU_RED_WIFI";
+const char* WIFI_PASS = "TU_CONTRASEÑA";
 
 // Red de respaldo
 const char* AP_SSID = "Carrito_ESP32";
